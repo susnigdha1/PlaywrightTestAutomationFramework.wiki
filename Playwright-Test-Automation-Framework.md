@@ -3,6 +3,10 @@
    Hi, I am Susnigdha Chatterjee, you can follow me on Linkedin: https://www.linkedin.com/in/susnigdha-chatterjee-45b92b55/, 
    Blogger: https://testautomationwithsusnigdhachatterjee.blogspot.com/. Kindly share my posts with your friends.
 
+**References:**
+
+   Playwright is a test automation tool from Microsoft. Playwright offers a java based maven dependency under Apache 2 opensource license. In this framework, the same dependency has been used, as is, together with Maven, Springboot, Cucumber, Junit5 and Java.
+
 **Setting up the framework**:
    
    Simply clone the project from GitHub URL using SSH. Then import it as a maven project
@@ -10,7 +14,7 @@
    install below plugins:
 
    1. Maven
-   2. Junit
+   2. Junit5
    3. Spring
 
    **JDK-11 or above is required for the Playwright version used in this project**
